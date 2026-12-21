@@ -5,7 +5,7 @@ description: >-
   designing, developing and evolving robust software solutions for businesses.
 url: "https://jgimenezaurre-sudo.github.io"
 baseurl: ""
-repository: "jgimenezaurre-sudo/JGIMENEZAURRE.github.io"
+repository: "jgimenezaurre-sudo/jgimenezaurre-sudo.github.io"
 remote_theme: YoussefRaafatNasry/portfolYOU
 
 ### Plugins ###
