@@ -1,8 +1,7 @@
 ### Site Settings ###
-title: "Javier Giménez Aurre | Senior Software Developer & .NET Consultant"
-description: >-
-  Senior Software Developer and .NET Consultant with over 19 years of experience
-  designing, developing and evolving robust software solutions for businesses.
+title: "Javier Giménez Aurre"
+description: >
+  Senior Software Developer and .NET
 url: "https://jgimenezaurre-sudo.github.io"
 baseurl: ""
 repository: "jgimenezaurre-sudo/jgimenezaurre-sudo.github.io"
