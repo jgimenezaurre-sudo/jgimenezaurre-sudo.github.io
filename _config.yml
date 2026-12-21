@@ -16,6 +16,8 @@ nav_exclude:
   - pages/tags.html
   - pages/404.html
   - pages/index.md
+  - pages/blog.html
+  - pages/about.md
   - documentation/partials/**
 
 ### Author Info ###
