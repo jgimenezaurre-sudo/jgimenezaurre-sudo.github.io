@@ -1,18 +1,16 @@
 ### Site Settings ###
 title: "Javier Giménez Aurre | Senior Software Developer & .NET Consultant"
 description: >-
-  Senior Software Developer and .NET Consultant with 19+ years of experience
+  Senior Software Developer and .NET Consultant with over 19 years of experience
   designing, developing and evolving robust software solutions for businesses.
-url: "https://jgimenezaurre.github.io"
+url: "https://jgimenezaurre-sudo.github.io"
 baseurl: ""
-repository: "JGIMENEZAURRE/JGIMENEZAURRE.github.io"
+repository: "jgimenezaurre-sudo/JGIMENEZAURRE.github.io"
 remote_theme: YoussefRaafatNasry/portfolYOU
-
 
 ### Plugins ###
 plugins:
   - jemoji
-
 
 ### Navbar Settings ###
 nav_exclude:
@@ -21,17 +19,14 @@ nav_exclude:
   - pages/index.md
   - documentation/partials/**
 
-
 ### Author Info ###
 author:
   name: "Javier Giménez Aurre"
   email: "jgimenezaurre@gmail.com"
-  github: "JGIMENEZAURRE"
-
+  github: "jgimenezaurre-sudo"
 
 ### Posts ###
 permalink: /blog/:title
-
 
 ### Collections ###
 collections:
@@ -40,7 +35,6 @@ collections:
     permalink: /projects/:name
   elements:
     output: true
-
 
 ### Defaults for collections ###
 defaults:
@@ -54,7 +48,6 @@ defaults:
       type: "elements"
     values:
       layout: "element"
-
 
 ### Exclude from processing ###
 exclude:
