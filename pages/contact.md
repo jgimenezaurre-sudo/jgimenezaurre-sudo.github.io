@@ -11,7 +11,13 @@ weight: 6
 
 *Send me a message with your project, your goals and the type of guidance or support you need. I will review it and get back to you with the next steps.*
 
-<form id="project-enquiry">
+<form action="https://formsubmit.co/jgimenezaurre@gmail.com" method="POST">
+
+  <input type="hidden" name="_subject" value="New project enquiry - Javier Giménez Aurre">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="true">
+
+  <input type="text" name="_honey" style="display:none">
 
   <div class="form-group">
     <label for="name">Name *</label>
@@ -37,6 +43,7 @@ weight: 6
     <label for="service">Which service are you interested in? *</label>
     <select id="service" name="service" class="form-control" required>
       <option value="" selected disabled>Select a service</option>
+
       <optgroup label="Service Packages">
         <option value="Custom REST API Development">Custom REST API Development</option>
         <option value="Systems and Application Integration">Systems and Application Integration</option>
@@ -44,6 +51,7 @@ weight: 6
         <option value="Software Maintenance and Evolution">Software Maintenance and Evolution</option>
         <option value="Technical Reinforcement for Development Teams">Technical Reinforcement for Development Teams</option>
       </optgroup>
+
       <optgroup label="Individual Services">
         <option value="REST Endpoint Development">REST Endpoint Development</option>
         <option value="Small REST API Development">Small REST API Development</option>
@@ -51,6 +59,7 @@ weight: 6
         <option value=".NET Bug Fixing">.NET Bug Fixing</option>
         <option value="Angular Feature Development">Angular Feature Development</option>
       </optgroup>
+
       <option value="Other / Not sure yet">Other / Not sure yet</option>
     </select>
   </div>
@@ -62,8 +71,25 @@ weight: 6
 
   <p><small>* Required fields</small></p>
 
-  <button type="button" class="btn btn-primary">SEND MESSAGE</button>
+  <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
 
 </form>
-
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const params = new URLSearchParams(window.location.search);
+  const selectedService = params.get("service");
+  const serviceField = document.getElementById("service");
+
+  if (selectedService && serviceField) {
+    const matchingOption = Array.from(serviceField.options).find(
+      option => option.value === selectedService
+    );
+
+    if (matchingOption) {
+      serviceField.value = selectedService;
+    }
+  }
+});
+</script>
