@@ -1,20 +1,62 @@
 ---
-layout: page
-title: About
-permalink: /about/
-weight: 3
+layout: default
+permalink: /
 ---
 
-# **About Me**
+<div class="container">
 
-Hi I am **{{ site.author.name }}** :wave:,<br>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  <section class="text-center py-5">
 
-<div class="row">
-{% include about/skills.html title="Programming Skills" source=site.data.programming-skills %}
-{% include about/skills.html title="Other Skills" source=site.data.other-skills %}
-</div>
+    <h1>JAVIER GIMÉNEZ AURRE</h1>
 
-<div class="row">
-{% include about/timeline.html %}
+    <h3>Senior Software Developer | .NET Consultant</h3>
+
+    <p class="lead mt-4">
+      My mission is to help businesses overcome their technological challenges by designing and developing robust, efficient software solutions tailored to their business needs.
+    </p>
+
+    <p class="mt-4">
+      <a href="/contact/#contact-form" class="btn btn-primary">
+        LET'S WORK TOGETHER
+      </a>
+    </p>
+
+  </section>
+
+  <section class="row text-center py-4">
+
+    <div class="col-md-4 mb-4">
+      <h2>19+</h2>
+      <p>Years of experience</p>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <h2>5+</h2>
+      <p>Industries</p>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <h2>18</h2>
+      <p>Technologies applied</p>
+    </div>
+
+  </section>
+
+  <section class="text-center py-4">
+
+    <h2>Software solutions tailored to your business</h2>
+
+    <p>
+      Explore my professional experience, development projects and software services.
+    </p>
+
+    <p>
+      <a href="/about/">About Me</a> |
+      <a href="/experience/">Professional Experience</a> |
+      <a href="/projects/">Projects</a> |
+      <a href="/services/">Services</a>
+    </p>
+
+  </section>
+
 </div>
