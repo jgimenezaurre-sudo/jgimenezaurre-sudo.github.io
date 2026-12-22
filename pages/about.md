@@ -5,60 +5,41 @@ permalink: /about/
 weight: 2
 ---
 
-<div class="container">
+# About Me
 
-  <section class="text-center py-5">
+I am Javier Giménez Aurre, a Senior Software Developer and .NET Consultant with over 19 years of professional experience in software development.
 
-    <h1>JAVIER GIMÉNEZ AURRE</h1>
+Throughout my career, I have worked on technology solutions for different business sectors, contributing to the development, improvement and evolution of applications and systems.
 
-    <h3>Senior Software Developer | .NET Consultant</h3>
+My experience includes backend development, application integrations, database solutions and frontend features, as well as technical leadership in software projects.
 
-    <p class="lead mt-4">
-      My mission is to help businesses overcome their technological challenges by designing and developing robust, efficient software solutions tailored to their business needs.
-    </p>
+## Professional Background
 
-    <p class="mt-4">
-      <a href="/contact/#contact-form" class="btn btn-primary">
-        LET'S WORK TOGETHER
-      </a>
-    </p>
+My professional journey has involved working with companies in sectors such as real estate valuation, engineering, and medical sample and biobank management.
 
-  </section>
+These experiences have given me the opportunity to work with different business environments, understand their technical requirements and contribute to software solutions adapted to their needs.
 
-  <section class="row text-center py-4">
+## Technical Expertise
 
-    <div class="col-md-4 mb-4">
-      <h2>19+</h2>
-      <p>Years of experience</p>
-    </div>
+My technical experience includes:
 
-    <div class="col-md-4 mb-4">
-      <h2>5+</h2>
-      <p>Industries</p>
-    </div>
+- .NET and C#
+- Angular
+- SQL Server
+- PostgreSQL
+- Python
+- Entity Framework Core
 
-    <div class="col-md-4 mb-4">
-      <h2>18</h2>
-      <p>Technologies applied</p>
-    </div>
+I also work with technologies and tools related to API development, database management, application integration and software testing.
 
-  </section>
+## Working with Businesses
 
-  <section class="text-center py-4">
+As an independent software developer and consultant, I focus on understanding each project's technical requirements and business context before defining an appropriate solution.
 
-    <h2>Software solutions tailored to your business</h2>
+My goal is to help businesses develop, maintain and evolve software that responds to their needs, with a practical approach to solving technological challenges.
 
-    <p>
-      Explore my professional experience, development projects and software services.
-    </p>
+---
 
-    <p>
-      <a href="/about/">About Me</a> |
-      <a href="/experience/">Professional Experience</a> |
-      <a href="/projects/">Projects</a> |
-      <a href="/services/">Services</a>
-    </p>
+**Interested in working together?**
 
-  </section>
-
-</div>
+[Let's work together](/contact/#contact-form)
