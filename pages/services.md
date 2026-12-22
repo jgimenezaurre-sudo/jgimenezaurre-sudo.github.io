@@ -2,7 +2,7 @@
 layout: default
 title: Services
 permalink: /services/
-weight: 4
+weight: 5
 ---
 
 # Services
