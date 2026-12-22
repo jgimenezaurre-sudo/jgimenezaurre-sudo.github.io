@@ -6,10 +6,10 @@ weight: 6
 ---
 
 <div id="contact-form">
+<h1>Let's work together!</h1>
 
-# Let's work together!
+<p><em>Send me a message with your project, your goals and the type of guidance or support you need. I will review it and get back to you with the next steps.</em></p>
 
-*Send me a message with your project, your goals and the type of guidance or support you need. I will review it and get back to you with the next steps.*
 
 <form action="https://formsubmit.co/jgimenezaurre@gmail.com" method="POST">
 
