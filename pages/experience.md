@@ -2,7 +2,7 @@
 layout: default
 title: Professional Experience
 permalink: /experience/
-weight: 2
+weight: 3
 ---
 
 # Professional Experience
