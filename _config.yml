@@ -17,7 +17,6 @@ nav_exclude:
   - pages/404.html
   - pages/index.md
   - pages/blog.html
-  - pages/about.md
   - documentation/partials/**
   - documentation/docs.md
   - documentation/elements.html
