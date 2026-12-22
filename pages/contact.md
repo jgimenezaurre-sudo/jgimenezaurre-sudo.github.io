@@ -2,7 +2,7 @@
 layout: default
 title: Contact
 permalink: /contact/
-weight: 5
+weight: 6
 ---
 
 <div id="contact-form">
