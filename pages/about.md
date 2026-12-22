@@ -1,6 +1,8 @@
 ---
-layout: default
-permalink: /
+layout: page
+title: About Me
+permalink: /about/
+weight: 2
 ---
 
 <div class="container">
